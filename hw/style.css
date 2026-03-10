@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    font-family: "Red Hat Display", sans-serif;
+}
+
+
+.main-div2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center ;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.chat{
+    display: flex;
+    text-align: center;
+    font-size: 64px;
+    font-weight: 900;
+    width: 445px;
+    margin-left: 750px;
+    margin-top: 108px;
+}
+
+.p{
+    display: flex;
+    flex-direction: column;
+}
+
+.Meet{
+    width: 500px;
+    text-align: center;
+    margin-top: 34px;
+    width: 540;
+    height: 52px;
+    color: #87879D;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.p1{
+    width: 445px;
+    height: 128px;
+    text-align: center;
+    font-size: 64px;
+    font-weight: 900;
+}
+
+.btn{
+    display: flex;
+    align-items: center ;
+    justify-content: center;
+    gap: 20px;
+}
+
+.v{
+    width: 193px;
+    height: 58px;
+    border-radius: 29px;
+    background-color: #4D96A9;
+    color: white;
+    font-size: 16px;
+    font-weight: 900;
+}
+
+span{
+    font-size: 16px;
+    font-weight: 900;
+    color: #8FE3F9;
+}
+
+.w{
+    width: 193px;
+    height: 58px;
+    border-radius: 29px;
+    background-color: #855FB1;
+    color: white;
+    font-size: 16px;
+    font-weight: 900;
+}
+
+
+
+.step{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 110px;
+}
+
+.line{
+    width: 2px;
+    height: 120px;
+    background-color: #d1d1d1;
+}
+
+.circle{
+    width: 80px;
+    height: 80px;
+    border: 2px solid #d1d1d1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+}
+
+.vid{
+        display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 64px;
+}
+
+.video{
+    width: 255;
+    height: 242px;
+    margin-left: 30px;
+}
+
+.women{
+    width: 255;
+    height: 242px;
+    margin-left: 30px;
+}
+
+.men{
+    width: 255;
+    height: 242px;
+    margin-left: 30px;
+}
+
+.txt{
+    width: 255;
+    height: 242px;
+    margin-left: 30px;
+}
+
+.all{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 122px;
+}
+.paragraphs{
+    font-size: 16px;
+    font-weight: 900;
+    color: #4D96A9;
+    width: 241px;
+}
+
+.smart{
+    font-size: 40px;
+    font-weight: 900;
+    width: 445px;
+    margin-top: 16px;
+}
+
+.send{
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 32px;
+    width: 540px;
+    color: #87879D;
+}
+
+.circle2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 72px;
+    flex-direction: column;
+    position: absolute;
+    top: 1430px;
+    left: 915px;
+}
+
+.line2{
+    background-color: #87879D;
+    height: 84px;
+    width: 1px;
+}
+
+.two{
+    width: 56px;
+    height: 56px;
+    border: 1px solid #87879D;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+footer{
+    padding-top: 104px;
+    padding-bottom: 116px;
+    padding-left: 165px;
+    padding-right: 165px;
+    height: 308px;
+    background-image: url("image-footer.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 184px;
+}
+
+button{
+    border-radius: 29px;
+    width: 193px;
+    height: 58px;
+    background-color: #855FB1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+}
+
+.fota{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 92px;
+}
+
+.ex{
+    font-size: 40px;
+    font-weight: 900;
+    width: 350px;
+    color: white;
+}
+
+.stay{
+    width: 350px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #FAFAFA;
+}
+
+.span2{
+    color: #D9B8FF;
+    font-size: ;
+}
+
+.dowloa{
+    width: 75px;
+    color: #FFFFFF;
+}
